@@ -1,18 +1,18 @@
 BEGIN 3:spi_if:fast__2:work
+    mosi :  1:top:fast:work
     ss :  1:top:fast:work
     miso :  1:top:fast:work
     sclk :  1:top:fast:work
-    mosi :  1:top:fast:work
 END 
 BEGIN 3:apb_if:fast__2:work
+    paddr :  1:top:fast:work
+    psel :  1:top:fast:work
+    pready :  1:top:fast:work
+    pwdata :  1:top:fast:work
     preset_n :  1:top:fast:work
     spi_int :  1:top:fast:work
     pwrite :  1:top:fast:work
     prdata :  1:top:fast:work
     penable :  1:top:fast:work
     pslvrr :  1:top:fast:work
-    paddr :  1:top:fast:work
-    psel :  1:top:fast:work
-    pready :  1:top:fast:work
-    pwdata :  1:top:fast:work
 END 
