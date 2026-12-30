@@ -48,7 +48,7 @@ begin
 	else       
 	begin
 		count<=0;
-		sclk<=0;
+		sclk<=cpol;
 	end
 
 end

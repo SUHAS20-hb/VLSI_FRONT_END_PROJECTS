@@ -70,7 +70,7 @@ class apb_driver extends uvm_driver #(apb_xtns);
   	   end while (!vif.apb_drv_cb.pready);
 
    // APB IDLE
-      @(vif.apb_drv_cb);
+     // @(vif.apb_drv_cb);
      		 vif.apb_drv_cb.psel    <= 0;
      		 vif.apb_drv_cb.penable <= 0;
 

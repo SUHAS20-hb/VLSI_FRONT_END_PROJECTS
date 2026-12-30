@@ -71,7 +71,7 @@ begin
 				   begin
 					   if(mosi_sent_sclk_0)
 					   begin
-						   mosi_o<=shift_reg[count];
+						   mosi_o<=shift_reg[count1];
 						   count1<=count1-1;
 					   end
 					   else

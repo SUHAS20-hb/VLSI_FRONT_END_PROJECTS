@@ -72,7 +72,7 @@ class spi_driver extends uvm_driver #(spi_xtns);
 	for(int i=(cphase?0:1);i<8;i++)
 	begin
 	
-	if(cpol)
+	if(cpol==cphase)
 		@(posedge vif.spi_drv_cb.sclk);
 	else
 		@(negedge vif.spi_drv_cb.sclk);
