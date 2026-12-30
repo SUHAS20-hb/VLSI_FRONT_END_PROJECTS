@@ -1,0 +1,1491 @@
+Command: vcs -l vcs.log -timescale=1ns/1ps -sverilog -ntb_opts uvm -debug_access+all \
+-full64 -kdb -lca -P /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab \
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/pli.a \
+../rtl/apb_if.sv ../rtl/apb_slave.v ../rtl/br_gen.v ../rtl/sc_select.v ../rtl/shift_reg.v \
+../rtl/spi_if.sv ../rtl/spi_top.v +incdir+../tb +incdir+../test +incdir+../apb_master_agent_top \
++incdir+../spi_slave_agent_top ../test/apb_spi_pkg.sv ../tb/top.sv
+                         Chronologic VCS (TM)
+         Version X-2025.06_Full64 -- Wed Dec 30 10:08:55 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS Release Notes
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 1
+  The function/task '$fsdbDumpvars' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpvars vs call=novas_call_phaseout_fsdbDumpvars
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  2
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 2
+  The function/task '$fsdbDumpvarsES' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpvarsES vs call=novas_call_phaseout_fsdbDumpvarsES
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  3
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 3
+  The function/task '$fsdbDumpMDA' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDumpMDA vs call=novas_call_phaseout_fsdbDumpMDA
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  4
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 4
+  The function/task '$fsdbDumpSVA' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDumpSVA vs call=novas_call_phaseout_fsdbDumpSVA
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  5
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 5
+  The function/task '$fsdbDumpvarsByFile' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbDumpvarsByFile vs 
+  call=novas_call_phaseout_fsdbDumpvarsByFile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  6
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 6
+  The function/task '$fsdbSuppress' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbSuppress vs call=novas_call_phaseout_fsdbSuppress
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  7
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 7
+  The function/task '$fsdbDumpon' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_fsdbDumpon vs call=novas_call_phaseout_fsdbDumpon
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  8
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 8
+  The function/task '$fsdbDumpoff' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDumpoff vs call=novas_call_phaseout_fsdbDumpoff
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  9
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 9
+  The function/task '$fsdbSwitchDumpfile' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbSwitchDumpfile vs 
+  call=novas_call_phaseout_fsdbSwitchDumpfile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  10
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 10
+  The function/task '$fsdbDumpfile' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpfile vs call=novas_call_phaseout_fsdbDumpfile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  11
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 11
+  The function/task '$fsdbAutoSwitchDumpfile' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbAutoSwitchDumpfile vs 
+  call=novas_call_phaseout_fsdbAutoSwitchDumpfile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  12
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 12
+  The function/task '$fsdbDumpFinish' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpFinish vs call=novas_call_phaseout_fsdbDumpFinish
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  13
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 13
+  The function/task '$fsdbDumpflush' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpflush vs call=novas_call_phaseout_fsdbDumpflush
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  14
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 14
+  The function/task '$fsdbLog' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_fsdbLog vs call=novas_call_phaseout_fsdbLog
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  15
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 15
+  The function/task '$fsdbAddRuntimeSignal' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbAddRuntimeSignal vs 
+  call=novas_call_phaseout_fsdbAddRuntimeSignal
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  16
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 16
+  The function/task '$fsdbDumpSC' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_fsdbDumpSC vs call=novas_call_phaseout_fsdbDumpSC
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  17
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 17
+  The function/task '$fsdbDumpvarsToFile' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbDumpvarsToFile vs 
+  call=novas_call_phaseout_fsdbDumpvarsToFile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  18
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 18
+  The function/task '$sps_create_transaction_stream' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_sps_create_transaction_stream vs 
+  call=novas_call_phaseout_sps_create_transaction_stream
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  19
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 19
+  The function/task '$sps_begin_transaction' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_sps_begin_transaction vs 
+  call=novas_call_phaseout_sps_begin_transaction
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  20
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 20
+  The function/task '$sps_end_transaction' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_sps_end_transaction vs 
+  call=novas_call_phaseout_sps_end_transaction
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  21
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 21
+  The function/task '$sps_free_transaction' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_sps_free_transaction vs 
+  call=novas_call_phaseout_sps_free_transaction
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  22
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 22
+  The function/task '$sps_add_attribute' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_sps_add_attribute vs 
+  call=novas_call_phaseout_sps_add_attribute
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  23
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 23
+  The function/task '$sps_update_label' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_sps_update_label vs 
+  call=novas_call_phaseout_sps_update_label
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  24
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 24
+  The function/task '$sps_add_relation' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_sps_add_relation vs 
+  call=novas_call_phaseout_sps_add_relation
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  25
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 25
+  The function/task '$fsdbWhatif' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_fsdbWhatif vs call=novas_call_phaseout_fsdbWhatif
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  26
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 26
+  The function/task '$paa_init' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_paa_init vs call=novas_call_phaseout_paa_init
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  27
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 27
+  The function/task '$paa_sync' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_paa_sync vs call=novas_call_phaseout_paa_sync
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  28
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 28
+  The function/task '$fsdbDumpClassMethod' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbDumpClassMethod vs 
+  call=novas_call_phaseout_fsdbDumpClassMethod
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  29
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 29
+  The function/task '$fsdbSuppressClassMethod' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbSuppressClassMethod vs 
+  call=novas_call_phaseout_fsdbSuppressClassMethod
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  30
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 30
+  The function/task '$fsdbSuppressClassProp' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbSuppressClassProp vs 
+  call=novas_call_phaseout_fsdbSuppressClassProp
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  31
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 31
+  The function/task '$fsdbDumpMDAByFile' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_fsdbDumpMDAByFile vs 
+  call=novas_call_phaseout_fsdbDumpMDAByFile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  32
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 33
+  The function/task '$fsdbTrans_create_stream_begin' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_create_stream_begin vs 
+  call=novas_call_phaseout_fsdbEvent_create_stream_begin
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  34
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 34
+  The function/task '$fsdbTrans_define_attribute' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_add_stream_attribute vs 
+  call=novas_call_phaseout_fsdbEvent_add_stream_attribute
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  35
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 35
+  The function/task '$fsdbTrans_create_stream_end' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_create_stream_end vs 
+  call=novas_call_phaseout_fsdbEvent_create_stream_end
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  36
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 36
+  The function/task '$fsdbTrans_begin' has mismatching multiple definitions in
+  PLI table(s):
+  call=novas_call_fsdbEvent_begin vs call=novas_call_phaseout_fsdbEvent_begin
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  37
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 37
+  The function/task '$fsdbTrans_set_label' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_set_label vs 
+  call=novas_call_phaseout_fsdbEvent_set_label
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  38
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 38
+  The function/task '$fsdbTrans_add_attribute' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_add_attribute vs 
+  call=novas_call_phaseout_fsdbEvent_add_attribute
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  39
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 39
+  The function/task '$fsdbTrans_add_tag' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_fsdbEvent_add_tag vs 
+  call=novas_call_phaseout_fsdbEvent_add_tag
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  40
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 40
+  The function/task '$fsdbTrans_end' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbEvent_end vs call=novas_call_phaseout_fsdbEvent_end
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  41
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 41
+  The function/task '$fsdbTrans_add_relation' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_add_relation vs 
+  call=novas_call_phaseout_fsdbEvent_add_relation
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  42
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 42
+  The function/task '$fsdbTrans_get_error_code' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_get_error_code vs 
+  call=novas_call_phaseout_fsdbEvent_get_error_code
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  43
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 43
+  The function/task '$fsdbTrans_add_stream_attribute' has mismatching multiple
+  definitions in PLI table(s):
+  call=novas_call_fsdbTrans_add_stream_attribute vs 
+  call=novas_call_phaseout_fsdbTrans_add_stream_attribute
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  44
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 44
+  The function/task '$fsdbTrans_add_scope_attribute' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbTrans_add_scope_attribute vs 
+  call=novas_call_phaseout_fsdbTrans_add_scope_attribute
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  45
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 45
+  The function/task '$sps_interactive' has mismatching multiple definitions in
+  PLI table(s):
+  call=novas_call_sps_interactive vs call=novas_call_phaseout_sps_interactive
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  46
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 46
+  The function/task '$sps_test' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_sps_test vs call=novas_call_phaseout_sps_test
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  47
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 47
+  The function/task '$fsdbDumpClassObject' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbDumpClassObject vs 
+  call=novas_call_phaseout_fsdbDumpClassObject
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  48
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 48
+  The function/task '$fsdbDumpClassObjectByFile' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbDumpClassObjectByFile vs 
+  call=novas_call_phaseout_fsdbDumpClassObjectByFile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  49
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 49
+  The function/task '$fsdbTrans_add_attribute_expand' has mismatching multiple
+  definitions in PLI table(s):
+  call=novas_call_fsdbEvent_add_attribute_expand vs 
+  call=novas_call_phaseout_fsdbEvent_add_attribute_expand
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  50
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 50
+  The function/task '$ridbDump' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_ridbDump vs call=novas_call_phaseout_ridbDump
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  51
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 51
+  The function/task '$sps_flush_file' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_sps_flush_file vs call=novas_call_phaseout_sps_flush_file
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  52
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 52
+  The function/task '$fsdbDumpPSL' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDumpPSL vs call=novas_call_phaseout_fsdbDumpPSL
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  53
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 53
+  The function/task '$fsdbDisplay' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDisplay vs call=novas_call_phaseout_fsdbDisplay
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  54
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 54
+  The function/task '$fsdbDumplimit' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumplimit vs call=novas_call_phaseout_fsdbDumplimit
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  55
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 55
+  The function/task '$fsdbDumpMem' has mismatching multiple definitions in PLI
+  table(s):
+  call=novas_call_fsdbDumpMem vs call=novas_call_phaseout_fsdbDumpMem
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  56
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 56
+  The function/task '$fsdbDumpMemNow' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpMemNow vs call=novas_call_phaseout_fsdbDumpMemNow
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  57
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 57
+  The function/task '$fsdbDumpMemInScope' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbDumpMemInScope vs 
+  call=novas_call_phaseout_fsdbDumpMemInScope
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  58
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 58
+  The function/task '$fsdbDumpMDANow' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpMDANow vs call=novas_call_phaseout_fsdbDumpMDANow
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  59
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 59
+  The function/task '$fsdbDumpMDAOnChange' has mismatching multiple 
+  definitions in PLI table(s):
+  call=novas_call_fsdbDumpMDAOnChange vs 
+  call=novas_call_phaseout_fsdbDumpMDAOnChange
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  60
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 60
+  The function/task '$fsdbDumpMDAInScope' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbDumpMDAInScope vs 
+  call=novas_call_phaseout_fsdbDumpMDAInScope
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  61
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 61
+  The function/task '$fsdbDumpMemInFile' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_fsdbDumpMemInFile vs 
+  call=novas_call_phaseout_fsdbDumpMemInFile
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  62
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 62
+  The function/task '$fsdbDumpPSLon' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpPSLon vs call=novas_call_phaseout_fsdbDumpPSLon
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  63
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 63
+  The function/task '$fsdbDumpPSLoff' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpPSLoff vs call=novas_call_phaseout_fsdbDumpPSLoff
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  64
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 64
+  The function/task '$fsdbDumpSVAon' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpSVAon vs call=novas_call_phaseout_fsdbDumpSVAon
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  65
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 65
+  The function/task '$fsdbDumpSVAoff' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpSVAoff vs call=novas_call_phaseout_fsdbDumpSVAoff
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  66
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 66
+  The function/task '$fsdbDumpStrength' has mismatching multiple definitions 
+  in PLI table(s):
+  call=novas_call_fsdbDumpStrength vs 
+  call=novas_call_phaseout_fsdbDumpStrength
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  67
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 67
+  The function/task '$fsdbDumpSingle' has mismatching multiple definitions in 
+  PLI table(s):
+  call=novas_call_fsdbDumpSingle vs call=novas_call_phaseout_fsdbDumpSingle
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  68
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 68
+  The function/task '$fsdbDumpIO' has mismatching multiple definitions in PLI 
+  table(s):
+  call=novas_call_fsdbDumpIO vs call=novas_call_phaseout_fsdbDumpIO
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  69
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 69
+  The function/task '$fsdbDumpPattern' has mismatching multiple definitions in
+  PLI table(s):
+  call=novas_call_fsdbDumpPattern vs call=novas_call_phaseout_fsdbDumpPattern
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  70
+
+
+Warning-[UFTMD] User function/task multiply defined
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/verdi.tab, 70
+  The function/task '$fsdbSubstituteHier' has mismatching multiple definitions
+  in PLI table(s):
+  call=novas_call_fsdbSubstituteHier vs 
+  call=novas_call_phaseout_fsdbSubstituteHier
+  This definition is ignored.
+  The previous definition is in:
+  /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab,
+  71
+
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_version_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/snps_macros.svp'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_message_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_phase_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_object_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_printer_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_tlm_defines.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_tlm_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_sequence_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_callback_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_reg_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/macros/uvm_deprecated_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/directc/uvm_directc.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/directc/uvm_seed.vh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/directc/uvm_directc.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_hdl.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_svcmd_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_regex.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_version.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_object_globals.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_misc.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_object.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_pool.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_queue.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_factory.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_registry.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_spell_chkr.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_resource.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/deprecated/uvm_resource_converter.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_resource_specializations.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_resource_db.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_config_db.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_printer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_comparer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_packer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_recorder.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_event_callback.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_event.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_barrier.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_callback.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_callback.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_report_catcher.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_report_server.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_report_handler.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_report_object.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_transaction.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_domain.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_bottomup_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_topdown_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_task_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_common_phases.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_runtime_phases.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_component.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_component.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_heartbeat.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_globals.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_cmdline_processor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_sqr_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_port_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_ports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_exports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_analysis_port.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_fifo_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_fifos.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm_req_rsp.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_sqr_connections.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm1/uvm_tlm.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_pair.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_policies.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_in_order_comparator.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_algorithmic_comparator.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_random_stimulus.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_subscriber.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_monitor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_driver.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_push_driver.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_scoreboard.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_agent.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_env.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_test.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/comps/uvm_comps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequence_item.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequencer_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequencer_analysis_fifo.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequencer_param_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequencer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_push_sequencer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequence_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequence.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequence_library.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_sequence_builtin.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/seq/uvm_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_time.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_generic_payload.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_ports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_exports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_sockets_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2_sockets.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/tlm2/uvm_tlm2.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_item.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_adapter.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_predictor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_sequence.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_cbs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_backdoor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_field.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_vreg_field.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_indirect.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_fifo.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_file.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_mem_mam.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_vreg.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_mem.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_map.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_block.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_hw_reset_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_bit_bash_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_mem_walk_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_mem_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_mem_shared_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_mem_built_in_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/snps_uvm_reg_bank.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/reg/uvm_reg_model.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/vcs_uvm_alt.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_pkg.sv'.
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_custom_install_vcs_recorder.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/msglog.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_msglog_report_server.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_vcs_recorder.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_vcs_record_interface.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_recorder.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_pli_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_recorder.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_reg_map_recording.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_message_catcher.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_pli_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_message_catcher.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/./dpi/uvm_verdi_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_reg_recording.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/include/verdi_trans_recorder_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_verdi_pli.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/uvm_custom_install_verdi_recorder.sv'
+Parsing design file '../rtl/apb_if.sv'
+Parsing design file '../rtl/apb_slave.v'
+Parsing design file '../rtl/br_gen.v'
+Parsing design file '../rtl/sc_select.v'
+Parsing design file '../rtl/shift_reg.v'
+Parsing design file '../rtl/spi_if.sv'
+Parsing design file '../rtl/spi_top.v'
+Parsing design file '../test/apb_spi_pkg.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/uvm_macros.svh'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_xtns.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_agent_config.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_driver.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_monitor.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_sequencer.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_seq.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_agent.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../apb_master_agent_top/apb_agent_top.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_xtns.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_agent_config.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_driver.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_monitor.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_sequencer.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_seq.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_agent.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../spi_slave_agent_top/spi_agent_top.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../tb/apb_spi_env_config.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../tb/apb_spi_scoreboard.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../tb/apb_spi_virtual_sequencer.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../tb/apb_spi_virtual_seq.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../tb/apb_spi_env.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing included file '../test/apb_spi_vtest.sv'.
+Back to file '../test/apb_spi_pkg.sv'.
+Parsing design file '../tb/top.sv'
+Top Level Modules:
+       uvm_custom_install_recording
+       uvm_custom_install_verdi_recording
+       top
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+11 modules and 0 UDP read.
+recompiling package vcs_paramclassrepository
+recompiling package _vcs_DPI_package
+recompiling package uvm_pkg
+recompiling package _vcs_msglog
+recompiling module uvm_custom_install_recording
+recompiling module uvm_custom_install_verdi_recording
+recompiling module apb_if
+recompiling module spi_if
+recompiling module spi_top
+recompiling package abp_spi_pkg
+recompiling module top
+All of 11 modules done
+make[1]: Entering directory '/home2/B132B/SuhasH/APB_SPI_2026/APB_SPI_2026/sim/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+g++ -w  -pipe -DVCS -DUVM_DPI_DO_TYPE_CHECK -fPIC -O -I/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/include \
+-c /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/dpi/uvm_dpi.cc \
+
+g++ -w  -pipe -DVCS -DUVM_DPI_DO_TYPE_CHECK -fPIC -O -I/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/include \
+-c /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/verdi/dpi/uvm_verdi_dpi.cpp \
+
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib -L/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o uvm_verdi_dpi.o   objs/amcQw_d.o \
+_85928_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o \
+rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/pli.a \
+-lvcsnew -lsimprofile -luclinative /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive      ./../simv.daidir/vc_hdrs.o \
+_vcs_pli_stub_.o   /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_save_restore_new.o \
+/home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/pli.a \
+-ldl -lm  -lc -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home2/B132B/SuhasH/APB_SPI_2026/APB_SPI_2026/sim/csrc' \
+
+CPU time: 10.942 seconds to compile + .246 seconds to elab + .920 seconds to link
+Verdi KDB elaboration done and the database successfully generated
+Command: /home2/B132B/SuhasH/APB_SPI_2026/APB_SPI_2026/sim/./simv -a vcs.log +fsdbfile+wave2.fsdb -cm_dir ./mem_cov2 +ntb_random_seed_automatic +UVM_TESTNAME=lsb_00_test
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 30 10:09 2026
+NOTE: automatic random seed used: 3519635399
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+*Verdi* ERROR: 'Enable FSDB dumping with option -debug/-debug_pp/-debug_all and option -P along with novas.tab file' is deprecated starting from VERDI2024.09.
+*Verdi* ERROR: Please use '-debug_access' along with a proper setting on VERDI_HOME environment variable in vcs compilation. For details, please refer to VCS manual for -debug_access usage.
+UVM_INFO @ 0: reporter [RNTST] Running test lsb_00_test...
+UVM_INFO ../test/apb_spi_vtest.sv(80) @ 0: uvm_test_top [lsb_00_test] Build phase
+UVM_INFO ../test/apb_spi_vtest.sv(170) @ 0: uvm_test_top [lsb_00_test] Build phase
+UVM_INFO ../tb/apb_spi_env.sv(24) @ 0: uvm_test_top.envh [apb_spi_env] Build Phase
+UVM_INFO ../apb_master_agent_top/apb_agent_top.sv(17) @ 0: uvm_test_top.envh.apb_top[0] [apb_agent_top] Build Phase
+UVM_INFO ../apb_master_agent_top/apb_agent.sv(21) @ 0: uvm_test_top.envh.apb_top[0].agnth [apb_agent] Build Phase
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(18) @ 0: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] Build Phase
+UVM_INFO ../apb_master_agent_top/apb_monitor.sv(21) @ 0: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] Build Phase
+UVM_INFO ../spi_slave_agent_top/spi_agent_top.sv(15) @ 0: uvm_test_top.envh.spi_top[0] [spi_agent_top] Build Phase
+UVM_INFO ../spi_slave_agent_top/spi_agent.sv(20) @ 0: uvm_test_top.envh.spi_top[0].agnth [spi_agent] Build Phase
+UVM_INFO ../spi_slave_agent_top/spi_driver.sv(18) @ 0: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] Build Phase
+UVM_INFO ../spi_slave_agent_top/spi_monitor.sv(21) @ 0: uvm_test_top.envh.spi_top[0].agnth.monh [spi_monitor] Build Phase
+UVM_INFO ../tb/apb_spi_virtual_sequencer.sv(17) @ 0: uvm_test_top.envh.v_sequencer [apb_spi_virtual_sequencer] Build Phase
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(28) @ 0: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] Connect Phase
+UVM_INFO ../apb_master_agent_top/apb_monitor.sv(32) @ 0: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] Connect Phase
+UVM_INFO ../apb_master_agent_top/apb_agent.sv(40) @ 0: uvm_test_top.envh.apb_top[0].agnth [apb_agent] Connect Phase
+UVM_INFO ../spi_slave_agent_top/spi_driver.sv(28) @ 0: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] Connect Phase
+UVM_INFO ../spi_slave_agent_top/spi_monitor.sv(31) @ 0: uvm_test_top.envh.spi_top[0].agnth.monh [spi_monitor] Connect Phase
+UVM_INFO ../spi_slave_agent_top/spi_agent.sv(40) @ 0: uvm_test_top.envh.spi_top[0].agnth [spi_agent] Connect Phase
+UVM_INFO ../tb/apb_spi_env.sv(37) @ 0: uvm_test_top.envh [apb_spi_env] Connect Phase
+UVM_INFO ../test/apb_spi_vtest.sv(91) @ 0: uvm_test_top [lsb_00_test] Connect phase
+UVM_INFO ../test/apb_spi_vtest.sv(99) @ 0: uvm_test_top [lsb_00_test] EOE phase
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 lsb_00_test                 -     @468 
+  envh                       apb_spi_env                 -     @489 
+    apb_top[0]               apb_agent_top               -     @506 
+      agnth                  apb_agent                   -     @763 
+        drvh                 apb_driver                  -     @776 
+          rsp_port           uvm_analysis_port           -     @793 
+          seq_item_port      uvm_seq_item_pull_port      -     @784 
+        monh                 apb_monitor                 -     @925 
+          monitor_port       uvm_analysis_port           -     @933 
+        seqrh                apb_sequencer               -     @802 
+          rsp_export         uvm_analysis_export         -     @810 
+          seq_item_export    uvm_seq_item_pull_imp       -     @916 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb[0]                    apb_spi_scoreboard          -     @649 
+      fifo_apb               uvm_tlm_analysis_fifo #(T)  -     @657 
+        analysis_export      uvm_analysis_imp            -     @701 
+        get_ap               uvm_analysis_port           -     @692 
+        get_peek_export      uvm_get_peek_imp            -     @674 
+        put_ap               uvm_analysis_port           -     @683 
+        put_export           uvm_put_imp                 -     @665 
+      fifo_spi               uvm_tlm_analysis_fifo #(T)  -     @710 
+        analysis_export      uvm_analysis_imp            -     @754 
+        get_ap               uvm_analysis_port           -     @745 
+        get_peek_export      uvm_get_peek_imp            -     @727 
+        put_ap               uvm_analysis_port           -     @736 
+        put_export           uvm_put_imp                 -     @718 
+    spi_top[0]               spi_agent_top               -     @518 
+      agnth                  spi_agent                   -     @949 
+        drvh                 spi_driver                  -     @962 
+          rsp_port           uvm_analysis_port           -     @979 
+          seq_item_port      uvm_seq_item_pull_port      -     @970 
+        monh                 spi_monitor                 -     @1111
+          monitor_port       uvm_analysis_port           -     @1119
+        seqrh                spi_sequencer               -     @988 
+          rsp_export         uvm_analysis_export         -     @996 
+          seq_item_export    uvm_seq_item_pull_imp       -     @1102
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    v_sequencer              apb_spi_virtual_sequencer   -     @526 
+      rsp_export             uvm_analysis_export         -     @534 
+      seq_item_export        uvm_seq_item_pull_imp       -     @640 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(36) @ 0: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] RUN Phase
+UVM_INFO ../apb_master_agent_top/apb_monitor.sv(41) @ 0: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] RUN Phase
+UVM_INFO ../spi_slave_agent_top/spi_driver.sv(36) @ 0: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] RUN Phase
+UVM_INFO ../spi_slave_agent_top/spi_monitor.sv(39) @ 0: uvm_test_top.envh.spi_top[0].agnth.monh [spi_monitor] RUN Phase
+UVM_INFO ../test/apb_spi_vtest.sv(179) @ 0: uvm_test_top [lsb_00_test] Run Phase
+UVM_INFO ../tb/apb_spi_virtual_seq.sv(108) @ 0: uvm_test_top.envh.v_sequencer@@vseqh [apb_spi_virtual_sequence_00_lsb] Body called
+UVM_INFO ../apb_master_agent_top/apb_seq.sv(71) @ 0: uvm_test_top.envh.apb_top[0].agnth.seqrh@@s_00_lsb [apb_seq_00_lsb] Body called
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 90000: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                            
+------------------------------------------------------------------------------------------------
+req                            apb_xtns  -     @1163                                            
+  begin_time                   time      64    0                                                
+  depth                        int       32    'd2                                              
+  parent sequence (name)       string    8     s_00_lsb                                         
+  parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+  sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+  Preset_n                     integral  1     'bx                                              
+  paddr                        integral  3     'b0                                              
+  pwrite                       integral  1     'b1                                              
+  Psel                         integral  1     'bx                                              
+  Penable                      integral  1     'bx                                              
+  Pwdata                       integral  8     'b1010001                                        
+  Prdata                       integral  8     'bxxxxxxxx                                       
+  Pready                       integral  1     'bx                                              
+  Pslvrr                       integral  1     'bx                                              
+------------------------------------------------------------------------------------------------
+
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 190000: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                            
+------------------------------------------------------------------------------------------------
+req                            apb_xtns  -     @1240                                            
+  begin_time                   time      64    90000                                            
+  depth                        int       32    'd2                                              
+  parent sequence (name)       string    8     s_00_lsb                                         
+  parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+  sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+  Preset_n                     integral  1     'bx                                              
+  paddr                        integral  3     'b1                                              
+  pwrite                       integral  1     'b1                                              
+  Psel                         integral  1     'bx                                              
+  Penable                      integral  1     'bx                                              
+  Pwdata                       integral  8     'b0                                              
+  Prdata                       integral  8     'bxxxxxxxx                                       
+  Pready                       integral  1     'bx                                              
+  Pslvrr                       integral  1     'bx                                              
+------------------------------------------------------------------------------------------------
+
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 290000: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                            
+------------------------------------------------------------------------------------------------
+req                            apb_xtns  -     @1244                                            
+  begin_time                   time      64    190000                                           
+  depth                        int       32    'd2                                              
+  parent sequence (name)       string    8     s_00_lsb                                         
+  parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+  sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+  Preset_n                     integral  1     'bx                                              
+  paddr                        integral  3     'b10                                             
+  pwrite                       integral  1     'b1                                              
+  Psel                         integral  1     'bx                                              
+  Penable                      integral  1     'bx                                              
+  Pwdata                       integral  8     'b10                                             
+  Prdata                       integral  8     'bxxxxxxxx                                       
+  Pready                       integral  1     'bx                                              
+  Pslvrr                       integral  1     'bx                                              
+------------------------------------------------------------------------------------------------
+
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 390000: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                            
+------------------------------------------------------------------------------------------------
+req                            apb_xtns  -     @1248                                            
+  begin_time                   time      64    290000                                           
+  depth                        int       32    'd2                                              
+  parent sequence (name)       string    8     s_00_lsb                                         
+  parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+  sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+  Preset_n                     integral  1     'bx                                              
+  paddr                        integral  3     'b101                                            
+  pwrite                       integral  1     'b1                                              
+  Psel                         integral  1     'bx                                              
+  Penable                      integral  1     'bx                                              
+  Pwdata                       integral  8     'b1000                                           
+  Prdata                       integral  8     'bxxxxxxxx                                       
+  Pready                       integral  1     'bx                                              
+  Pslvrr                       integral  1     'bx                                              
+------------------------------------------------------------------------------------------------
+
+UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 490000: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                            
+------------------------------------------------------------------------------------------------
+req                            apb_xtns  -     @1252                                            
+  begin_time                   time      64    390000                                           
+  depth                        int       32    'd2                                              
+  parent sequence (name)       string    8     s_00_lsb                                         
+  parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+  sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+  Preset_n                     integral  1     'bx                                              
+  paddr                        integral  3     'b11                                             
+  pwrite                       integral  1     'b0                                              
+  Psel                         integral  1     'bx                                              
+  Penable                      integral  1     'bx                                              
+  Pwdata                       integral  8     'b0                                              
+  Prdata                       integral  8     'bxxxxxxxx                                       
+  Pready                       integral  1     'bx                                              
+  Pslvrr                       integral  1     'bx                                              
+------------------------------------------------------------------------------------------------
+
+UVM_INFO ../spi_slave_agent_top/spi_seq.sv(25) @ 490000: uvm_test_top.envh.spi_top[0].agnth.seqrh@@spi_reset_seqh [spi_seq_reset] Body called
+UVM_INFO ../spi_slave_agent_top/spi_driver.sv(80) @ 1750000: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                  
+------------------------------------------------------------------------------------------------------
+req                            spi_xtns  -     @1257                                                  
+  begin_time                   time      64    490000                                                 
+  depth                        int       32    'd2                                                    
+  parent sequence (name)       string    14    spi_reset_seqh                                         
+  parent sequence (full name)  string    55    uvm_test_top.envh.spi_top[0].agnth.seqrh.spi_reset_seqh
+  sequencer                    string    40    uvm_test_top.envh.spi_top[0].agnth.seqrh               
+  ss                           integral  1     'bx                                                    
+  sclk                         integral  1     'bx                                                    
+  miso                         integral  8     'b11111010                                             
+  mosi                         integral  8     'bxxxxxxxx                                             
+------------------------------------------------------------------------------------------------------
+
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 2750000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   38
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[TEST_DONE]     1
+[UVMTOP]     1
+[apb_agent]     2
+[apb_agent_top]     1
+[apb_driver]     8
+[apb_monitor]     3
+[apb_seq_00_lsb]     1
+[apb_spi_env]     2
+[apb_spi_virtual_sequence_00_lsb]     1
+[apb_spi_virtual_sequencer]     1
+[lsb_00_test]     5
+[spi_agent]     2
+[spi_agent_top]     1
+[spi_driver]     4
+[spi_monitor]     3
+[spi_seq_reset]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              2750000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2750000 ps
+CPU Time:      0.290 seconds;       Data structure size:   0.6Mb
+Wed Dec 30 10:09:07 2026

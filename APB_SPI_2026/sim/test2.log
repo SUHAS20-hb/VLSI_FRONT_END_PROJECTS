@@ -1,6 +1,10 @@
-# vsim -cvgperinstance -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;coverage save -onexit mem_cov1;run -all; exit" -wlf wave_file2.wlf -l test2.log -sv_seed random work.top "+UVM_TESTNAME=lsb_00_test" "+auto+findloop" "+UVM_OBJECTION_TRACE" 
-# Start time: 08:50:51 on Dec 30,2026
-# ** Note: (vsim-8009) Loading existing optimized design _opt
+# vsim -cvgperinstance -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;coverage save -onexit mem_cov1;run -all; exit" -wlf wave_file2.wlf -l test2.log -sv_seed random work.top "+UVM_TESTNAME=lsb_00_test" "+auto+findloop" 
+# Start time: 10:30:36 on Dec 30,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
 # //  Questa Sim-64
 # //  Version 2024.1_2 linux_x86_64 Mar 28 2024
 # //
@@ -31,7 +35,7 @@
 # Loading work.spi_if(fast__2)
 # Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
 # ** Warning: (vsim-8634) Code was not compiled with coverage options.
-# Sv_Seed = 1272173582
+# Sv_Seed = 1634908868
 #  log -r /* 
 # coverage save -onexit mem_cov1
 # run -all
@@ -136,19 +140,17 @@
 # --------------------------------------------------------------------
 # 
 # UVM_INFO ../test/apb_spi_vtest.sv(179) @ 0: uvm_test_top [lsb_00_test] Run Phase
-# UVM_INFO @ 0: run [OBJTN_TRC] Object uvm_test_top raised 1 objection(s): count=1  total=1
-# UVM_INFO @ 0: run [OBJTN_TRC] Object uvm_top added 1 objection(s) to its total (raised from source object uvm_test_top): count=0  total=1
 # UVM_INFO ../spi_slave_agent_top/spi_monitor.sv(39) @ 0: uvm_test_top.envh.spi_top[0].agnth.monh [spi_monitor] RUN Phase
 # UVM_INFO ../spi_slave_agent_top/spi_driver.sv(36) @ 0: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] RUN Phase
 # UVM_INFO ../apb_master_agent_top/apb_monitor.sv(41) @ 0: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] RUN Phase
 # UVM_INFO ../apb_master_agent_top/apb_driver.sv(36) @ 0: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] RUN Phase
 # UVM_INFO ../tb/apb_spi_virtual_seq.sv(108) @ 0: uvm_test_top.envh.v_sequencer@@vseqh [apb_spi_virtual_sequence_00_lsb] Body called
 # UVM_INFO ../apb_master_agent_top/apb_seq.sv(71) @ 0: uvm_test_top.envh.apb_top[0].agnth.seqrh@@s_00_lsb [apb_seq_00_lsb] Body called
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(82) @ 110: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 130: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
 # req                            apb_xtns  -     @1095                                            
-#   begin_time                   time      64    30                                               
+#   begin_time                   time      64    0                                                
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -164,11 +166,11 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(82) @ 190: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 270: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
 # req                            apb_xtns  -     @1172                                            
-#   begin_time                   time      64    110                                              
+#   begin_time                   time      64    130                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -184,11 +186,11 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(82) @ 270: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 410: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
 # req                            apb_xtns  -     @1176                                            
-#   begin_time                   time      64    190                                              
+#   begin_time                   time      64    270                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -204,11 +206,11 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(82) @ 350: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 550: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
 # req                            apb_xtns  -     @1180                                            
-#   begin_time                   time      64    270                                              
+#   begin_time                   time      64    410                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -224,11 +226,11 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(82) @ 430: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 690: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
 # req                            apb_xtns  -     @1184                                            
-#   begin_time                   time      64    350                                              
+#   begin_time                   time      64    550                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -244,37 +246,32 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../spi_slave_agent_top/spi_seq.sv(25) @ 430: uvm_test_top.envh.spi_top[0].agnth.seqrh@@spi_reset_seqh [spi_seq_reset] Body called
-# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(80) @ 1710: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
+# UVM_INFO ../spi_slave_agent_top/spi_seq.sv(25) @ 690: uvm_test_top.envh.spi_top[0].agnth.seqrh@@spi_reset_seqh [spi_seq_reset] Body called
+# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(80) @ 1910: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                                  
 # ------------------------------------------------------------------------------------------------------
 # req                            spi_xtns  -     @1189                                                  
-#   begin_time                   time      64    430                                                    
+#   begin_time                   time      64    690                                                    
 #   depth                        int       32    'd2                                                    
 #   parent sequence (name)       string    14    spi_reset_seqh                                         
 #   parent sequence (full name)  string    55    uvm_test_top.envh.spi_top[0].agnth.seqrh.spi_reset_seqh
 #   sequencer                    string    40    uvm_test_top.envh.spi_top[0].agnth.seqrh               
 #   ss                           integral  1     'b0x                                                   
 #   sclk                         integral  1     'b0x                                                   
-#   miso                         integral  8     'b11111001                                             
+#   miso                         integral  8     'b11001001                                             
 #   mosi                         integral  8     'b0xxxxxxxx                                            
 # ------------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO @ 2710: run [OBJTN_TRC] Object uvm_test_top dropped 1 objection(s): count=0  total=0
-# UVM_INFO @ 2710: run [OBJTN_TRC] Object uvm_test_top all_dropped 1 objection(s): count=0  total=0
-# UVM_INFO @ 2710: run [OBJTN_TRC] Object uvm_top subtracted 1 objection(s) from its total (dropped from source object uvm_test_top): count=0  total=0
-# UVM_INFO @ 2710: run [OBJTN_TRC] Object uvm_top subtracted 1 objection(s) from its total (all_dropped from source object uvm_test_top): count=0  total=0
-# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2710: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2910: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
 # 
 # --- UVM Report Summary ---
 # 
 # ** Report counts by severity
-# UVM_INFO :   46
+# UVM_INFO :   40
 # UVM_WARNING :    0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
 # ** Report counts by id
-# [OBJTN_TRC]     6
 # [Questa UVM]     2
 # [RNTST]     1
 # [TEST_DONE]     1
@@ -294,7 +291,7 @@
 # [spi_monitor]     3
 # [spi_seq_reset]     1
 # ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
-#    Time: 2710 ns  Iteration: 54  Instance: /top
+#    Time: 2910 ns  Iteration: 54  Instance: /top
 # Saving coverage database on exit...
-# End time: 08:50:52 on Dec 30,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 1
+# End time: 10:30:38 on Dec 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2

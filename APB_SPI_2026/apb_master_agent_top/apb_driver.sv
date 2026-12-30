@@ -34,7 +34,7 @@ class apb_driver extends uvm_driver #(apb_xtns);
 	task run_phase(uvm_phase phase);
 		super.run_phase(phase);
 	`uvm_info(get_type_name,"RUN Phase",UVM_LOW)
-		reset;
+	//	reset;
 	
 	forever
 		begin
@@ -48,7 +48,9 @@ class apb_driver extends uvm_driver #(apb_xtns);
 
 	task drv_to_dut(apb_xtns a_h);
 
-	 
+	 @(vif.apb_drv_cb);
+		vif.apb_drv_cb.preset_n<=1;
+
       // APB IDLE
       @(vif.apb_drv_cb);
      		 vif.apb_drv_cb.psel    <= 0;
@@ -66,11 +68,11 @@ class apb_driver extends uvm_driver #(apb_xtns);
       @(vif.apb_drv_cb);
      		 vif.apb_drv_cb.penable <= 1;
 
-      //do begin
-    //    @(vif.apb_drv_cb);
-  //    end while (!vif.apb_drv_cb.pready);
+      do begin
+    	  @(vif.apb_drv_cb);
+  	   end while (!vif.apb_drv_cb.pready);
 	
-	wait(!vif.apb_drv_cb.pready);
+//	wait(!vif.apb_drv_cb.pready);
 
    // APB IDLE
       @(vif.apb_drv_cb);

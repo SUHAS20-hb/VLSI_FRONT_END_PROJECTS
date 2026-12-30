@@ -127,7 +127,7 @@ run_reset_test_Questa: sv_cmp
 	vcover report  -cvg  -details -nocompactcrossbins -codeAll -assert -directive -html mem_cov1
 
 run_lsb_00_test_Questa: sv_cmp
-	vsim -cvgperinstance $(VSIMOPT) $(VSIMCOV) $(VSIMBATCH1)  -wlf wave_file2.wlf -l test2.log  -sv_seed random  work.top +UVM_TESTNAME=lsb_00_test +auto+findloop +UVM_OBJECTION_TRACE
+	vsim -cvgperinstance $(VSIMOPT) $(VSIMCOV) $(VSIMBATCH1)  -wlf wave_file2.wlf -l test2.log  -sv_seed random  work.top +UVM_TESTNAME=lsb_00_test +auto+findloop
 	vcover report  -cvg  -details -nocompactcrossbins -codeAll -assert -directive -html mem_cov2 
 
 run_lsb_01_test_Questa: sv_cmp

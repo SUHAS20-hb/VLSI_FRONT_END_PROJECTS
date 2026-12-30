@@ -1,0 +1,11 @@
+{"vcs1":{"timestamp_begin":1798605535.079291605, "rt":10.40, "ut":10.53, "st":0.37}}
+{"vcselab":{"timestamp_begin":1798605545.537535764, "rt":0.23, "ut":0.16, "st":0.06}}
+{"link":{"timestamp_begin":1798605545.807886936, "rt":0.86, "ut":0.65, "st":0.20}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1798605534.645366853}
+{"VCS_COMP_START_TIME": 1798605534.645366853}
+{"VCS_COMP_END_TIME": 1798605546.766205355}
+{"elabcom":{"timestamp_begin":1798605536.534624505,"rt":0.33, "ut":0.30, "st":0.06}}
+{"VCS_USER_OPTIONS": "-l vcs.log -timescale=1ns/1ps -sverilog -ntb_opts uvm -debug_access+all -full64 -kdb -lca -P /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/novas.tab /home/cad/eda/SYNOPSYS/verdi_vX-2025.06/verdi/X-2025.06/share/PLI/VCS/LINUX64/pli.a ../rtl/apb_if.sv ../rtl/apb_slave.v ../rtl/br_gen.v ../rtl/sc_select.v ../rtl/shift_reg.v ../rtl/spi_if.sv ../rtl/spi_top.v +incdir+../tb +incdir+../test +incdir+../apb_master_agent_top +incdir+../spi_slave_agent_top ../test/apb_spi_pkg.sv ../tb/top.sv"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
+{"vcs1": {"peak_mem": 475276}}
+{"vcselab": {"peak_mem": 166688}}
