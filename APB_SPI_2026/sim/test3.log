@@ -1,6 +1,10 @@
 # vsim -cvgperinstance -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;coverage save -onexit mem_cov1;run -all; exit" -wlf wave_file3.wlf -l test3.log -sv_seed random work.top "+UVM_TESTNAME=lsb_01_test" "+auto+findloop" 
-# Start time: 12:48:21 on Dec 30,2026
-# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Start time: 12:54:56 on Dec 30,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
 # //  Questa Sim-64
 # //  Version 2024.1_2 linux_x86_64 Mar 28 2024
 # //
@@ -31,7 +35,7 @@
 # Loading work.spi_if(fast__2)
 # Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
 # ** Warning: (vsim-8634) Code was not compiled with coverage options.
-# Sv_Seed = 4133100425
+# Sv_Seed = 955951334
 #  log -r /* 
 # coverage save -onexit mem_cov1
 # run -all
@@ -318,7 +322,7 @@
 #   Pslvrr    integral  1     'b0        
 # ---------------------------------------
 # 
-# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(85) @ 1790: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
+# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(85) @ 1710: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                                  
 # ------------------------------------------------------------------------------------------------------
 # req                            spi_xtns  -     @1100                                                  
@@ -329,7 +333,7 @@
 #   sequencer                    string    40    uvm_test_top.envh.spi_top[0].agnth.seqrh               
 #   ss                           integral  1     'b0x                                                   
 #   sclk                         integral  1     'b0x                                                   
-#   miso                         integral  8     'b11110000                                             
+#   miso                         integral  8     'b10001101                                             
 #   mosi                         integral  8     'b0xxxxxxxx                                            
 # ------------------------------------------------------------------------------------------------------
 # 
@@ -339,11 +343,11 @@
 # h1      spi_xtns  -     @1079     
 #   ss    integral  1     'b0       
 #   sclk  integral  1     'b0       
-#   miso  integral  8     'b1110000x
+#   miso  integral  8     'b10001101
 #   mosi  integral  8     'b1000    
 # ----------------------------------
 # 
-# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2790: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2710: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
 # 
 # --- UVM Report Summary ---
 # 
@@ -372,7 +376,7 @@
 # [spi_monitor]     4
 # [spi_seq]     1
 # ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
-#    Time: 2790 ns  Iteration: 54  Instance: /top
+#    Time: 2710 ns  Iteration: 54  Instance: /top
 # Saving coverage database on exit...
-# End time: 12:48:22 on Dec 30,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 1
+# End time: 12:54:58 on Dec 30,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 2

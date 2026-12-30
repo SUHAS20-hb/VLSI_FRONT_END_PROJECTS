@@ -73,9 +73,9 @@ class spi_driver extends uvm_driver #(spi_xtns);
 	begin
 	
 	if(cpol==cphase)
-		@(posedge vif.spi_drv_cb.sclk);
-	else
 		@(negedge vif.spi_drv_cb.sclk);
+	else
+		@(posedge vif.spi_drv_cb.sclk);
 
 
 		vif.spi_drv_cb.miso <= lsb ? a_h.miso[i] : a_h.miso[7-i];

@@ -164,7 +164,7 @@ endclass
 
 class apb_spi_virtual_sequence_10_lsb extends apb_spi_virtual_sequence_base;
 apb_seq_10_lsb s_10_lsb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_10_lsb)
 
@@ -177,21 +177,28 @@ task body();
 	super.body();
 
 	s_10_lsb=apb_seq_10_lsb::type_id::create("s_10_lsb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
+
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_10_lsb.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
 
+join
 endtask
 endclass
 
 
 class apb_spi_virtual_sequence_11_lsb extends apb_spi_virtual_sequence_base;
 apb_seq_11_lsb s_11_lsb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_11_lsb)
 
@@ -204,13 +211,23 @@ task body();
 	super.body();
 
 	s_11_lsb=apb_seq_11_lsb::type_id::create("s_11_lsb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
+
+
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_11_lsb.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+
+
+join
 
 endtask
 endclass
@@ -220,7 +237,7 @@ endclass
 
 class apb_spi_virtual_sequence_00_msb extends apb_spi_virtual_sequence_base;
 apb_seq_00_msb s_00_msb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_00_msb)
 
@@ -233,13 +250,21 @@ task body();
 	super.body();
 
 	s_00_msb=apb_seq_00_msb::type_id::create("s_00_msb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_00_msb.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+	
+
+join
 
 endtask
 endclass
@@ -248,7 +273,7 @@ endclass
 
 class apb_spi_virtual_sequence_01_msb extends apb_spi_virtual_sequence_base;
 apb_seq_01_msb s_01_msb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_01_msb)
 
@@ -261,20 +286,29 @@ task body();
 	super.body();
 
 	s_01_msb=apb_seq_01_msb::type_id::create("s_01_msb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
+
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_01_msb.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+
+
+join
 
 endtask
 endclass
 
 class apb_spi_virtual_sequence_10_msb extends apb_spi_virtual_sequence_base;
 apb_seq_10_msb s_10_msb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_10_msb)
 
@@ -287,20 +321,28 @@ task body();
 	super.body();
 
 	s_10_msb=apb_seq_10_msb::type_id::create("s_10_msb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
+
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_10_msb.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+
+join
 
 endtask
 endclass
 
 class apb_spi_virtual_sequence_11_msb extends apb_spi_virtual_sequence_base;
 apb_seq_11_msb s_11_msb;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_11_msb)
 
@@ -313,13 +355,21 @@ task body();
 	super.body();
 
 	s_11_msb=apb_seq_11_msb::type_id::create("s_11_msb");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
+
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_11_msb.start(apb_seqrh[i]);
 		end
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
 
+
+join
 
 endtask
 endclass
@@ -328,7 +378,7 @@ endclass
 
 class apb_spi_virtual_sequence_low_pw_mode extends apb_spi_virtual_sequence_base;
 apb_seq_low_pw_mode s_low_pw;
-
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_low_pw_mode)
 
@@ -341,13 +391,21 @@ task body();
 	super.body();
 
 	s_low_pw=apb_seq_low_pw_mode::type_id::create("s_low_pw");
+	spi_seqh=spi_seq::type_id::create("spi_seqh");
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_low_pw.start(apb_seqrh[i]);
 		end
 
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+	
+
+join
 
 endtask
 endclass

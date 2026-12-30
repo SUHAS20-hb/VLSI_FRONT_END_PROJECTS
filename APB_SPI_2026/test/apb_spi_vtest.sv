@@ -16,7 +16,7 @@ class apb_spi_vtest_base extends uvm_test;
          int has_apb_agent = 1;
          int has_spi_agent = 1;
 
-	logic [7:0]ctrl=8'b01010101;
+	logic [7:0]ctrl=8'b01011101;
 
    
 	function void config_apb_spi();
