@@ -1,5 +1,5 @@
 # vsim -cvgperinstance -vopt -voptargs="+acc" -coverage -sva -c -do " log -r /* ;coverage save -onexit mem_cov1;run -all; exit" -wlf wave_file2.wlf -l test2.log -sv_seed random work.top "+UVM_TESTNAME=lsb_00_test" "+auto+findloop" 
-# Start time: 10:30:36 on Dec 30,2026
+# Start time: 11:57:04 on Dec 30,2026
 # ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
@@ -35,7 +35,7 @@
 # Loading work.spi_if(fast__2)
 # Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
 # ** Warning: (vsim-8634) Code was not compiled with coverage options.
-# Sv_Seed = 1634908868
+# Sv_Seed = 3528684356
 #  log -r /* 
 # coverage save -onexit mem_cov1
 # run -all
@@ -146,11 +146,27 @@
 # UVM_INFO ../apb_master_agent_top/apb_driver.sv(36) @ 0: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] RUN Phase
 # UVM_INFO ../tb/apb_spi_virtual_seq.sv(108) @ 0: uvm_test_top.envh.v_sequencer@@vseqh [apb_spi_virtual_sequence_00_lsb] Body called
 # UVM_INFO ../apb_master_agent_top/apb_seq.sv(71) @ 0: uvm_test_top.envh.apb_top[0].agnth.seqrh@@s_00_lsb [apb_seq_00_lsb] Body called
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 130: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../spi_slave_agent_top/spi_seq.sv(25) @ 0: uvm_test_top.envh.spi_top[0].agnth.seqrh@@spi_reset_seqh [spi_seq] Body called
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 130: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1177      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b0        
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b1010001  
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 150: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
-# req                            apb_xtns  -     @1095                                            
-#   begin_time                   time      64    0                                                
+# req                            apb_xtns  -     @1096                                            
+#   begin_time                   time      64    30                                               
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -166,11 +182,41 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 270: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 150: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1181      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b0        
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b1010001  
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 250: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1190      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b1        
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0        
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 270: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
-# req                            apb_xtns  -     @1172                                            
-#   begin_time                   time      64    130                                              
+# req                            apb_xtns  -     @1186                                            
+#   begin_time                   time      64    150                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -186,10 +232,40 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 410: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 270: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1194      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b1        
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0        
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 370: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1202      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b10       
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b10       
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 390: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
-# req                            apb_xtns  -     @1176                                            
+# req                            apb_xtns  -     @1198                                            
 #   begin_time                   time      64    270                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
@@ -206,11 +282,41 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 550: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 390: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1206      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b10       
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b10       
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 490: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1214      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b101      
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b1000     
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 510: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
-# req                            apb_xtns  -     @1180                                            
-#   begin_time                   time      64    410                                              
+# req                            apb_xtns  -     @1210                                            
+#   begin_time                   time      64    390                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -226,11 +332,41 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../apb_master_agent_top/apb_driver.sv(84) @ 690: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 510: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1218      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b101      
+#   pwrite    integral  1     'b1        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b1000     
+#   Prdata    integral  8     'b0xxxxxxxx
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b1        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 610: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1226      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b11       
+#   pwrite    integral  1     'b0        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0xxxxxxxx
+#   Prdata    integral  8     'b11000    
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b0        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 630: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                            
 # ------------------------------------------------------------------------------------------------
-# req                            apb_xtns  -     @1184                                            
-#   begin_time                   time      64    550                                              
+# req                            apb_xtns  -     @1222                                            
+#   begin_time                   time      64    510                                              
 #   depth                        int       32    'd2                                              
 #   parent sequence (name)       string    8     s_00_lsb                                         
 #   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
@@ -246,28 +382,102 @@
 #   Pslvrr                       integral  1     'b0x                                             
 # ------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO ../spi_slave_agent_top/spi_seq.sv(25) @ 690: uvm_test_top.envh.spi_top[0].agnth.seqrh@@spi_reset_seqh [spi_seq_reset] Body called
-# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(80) @ 1910: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 630: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1230      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b11       
+#   pwrite    integral  1     'b0        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0xxxxxxxx
+#   Prdata    integral  8     'b11000    
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b0        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 730: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1238      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b101      
+#   pwrite    integral  1     'b0        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0xxxxxxxx
+#   Prdata    integral  8     'b0        
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b0        
+# ---------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_driver.sv(79) @ 750: uvm_test_top.envh.apb_top[0].agnth.drvh [apb_driver] ------------------------------------------------------------------------------------------------
+# Name                           Type      Size  Value                                            
+# ------------------------------------------------------------------------------------------------
+# req                            apb_xtns  -     @1234                                            
+#   begin_time                   time      64    630                                              
+#   depth                        int       32    'd2                                              
+#   parent sequence (name)       string    8     s_00_lsb                                         
+#   parent sequence (full name)  string    49    uvm_test_top.envh.apb_top[0].agnth.seqrh.s_00_lsb
+#   sequencer                    string    40    uvm_test_top.envh.apb_top[0].agnth.seqrh         
+#   Preset_n                     integral  1     'b0x                                             
+#   paddr                        integral  3     'b101                                            
+#   pwrite                       integral  1     'b0                                              
+#   Psel                         integral  1     'b0x                                             
+#   Penable                      integral  1     'b0x                                             
+#   Pwdata                       integral  8     'b0                                              
+#   Prdata                       integral  8     'b0xxxxxxxx                                      
+#   Pready                       integral  1     'b0x                                             
+#   Pslvrr                       integral  1     'b0x                                             
+# ------------------------------------------------------------------------------------------------
+# 
+# UVM_INFO ../apb_master_agent_top/apb_monitor.sv(84) @ 750: uvm_test_top.envh.apb_top[0].agnth.monh [apb_monitor] ---------------------------------------
+# Name        Type      Size  Value      
+# ---------------------------------------
+# tr          apb_xtns  -     @1242      
+#   Preset_n  integral  1     'b1        
+#   paddr     integral  3     'b101      
+#   pwrite    integral  1     'b0        
+#   Psel      integral  1     'b1        
+#   Penable   integral  1     'b1        
+#   Pwdata    integral  8     'b0xxxxxxxx
+#   Prdata    integral  8     'b0        
+#   Pready    integral  1     'b1        
+#   Pslvrr    integral  1     'b0        
+# ---------------------------------------
+# 
+# UVM_INFO ../spi_slave_agent_top/spi_driver.sv(83) @ 1710: uvm_test_top.envh.spi_top[0].agnth.drvh [spi_driver] ------------------------------------------------------------------------------------------------------
 # Name                           Type      Size  Value                                                  
 # ------------------------------------------------------------------------------------------------------
-# req                            spi_xtns  -     @1189                                                  
-#   begin_time                   time      64    690                                                    
+# req                            spi_xtns  -     @1100                                                  
+#   begin_time                   time      64    0                                                      
 #   depth                        int       32    'd2                                                    
 #   parent sequence (name)       string    14    spi_reset_seqh                                         
 #   parent sequence (full name)  string    55    uvm_test_top.envh.spi_top[0].agnth.seqrh.spi_reset_seqh
 #   sequencer                    string    40    uvm_test_top.envh.spi_top[0].agnth.seqrh               
 #   ss                           integral  1     'b0x                                                   
 #   sclk                         integral  1     'b0x                                                   
-#   miso                         integral  8     'b11001001                                             
+#   miso                         integral  8     'b100101                                               
 #   mosi                         integral  8     'b0xxxxxxxx                                            
 # ------------------------------------------------------------------------------------------------------
 # 
-# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2910: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../spi_slave_agent_top/spi_monitor.sv(119) @ 1790: uvm_test_top.envh.spi_top[0].agnth.monh [spi_monitor] --------------------------------
+# Name    Type      Size  Value   
+# --------------------------------
+# h1      spi_xtns  -     @1079   
+#   ss    integral  1     'b0     
+#   sclk  integral  1     'b1     
+#   miso  integral  8     'b100101
+#   mosi  integral  8     'b1000  
+# --------------------------------
+# 
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2510: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
 # 
 # --- UVM Report Summary ---
 # 
 # ** Report counts by severity
-# UVM_INFO :   40
+# UVM_INFO :   54
 # UVM_WARNING :    0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
@@ -278,8 +488,8 @@
 # [UVMTOP]     1
 # [apb_agent]     2
 # [apb_agent_top]     1
-# [apb_driver]     8
-# [apb_monitor]     3
+# [apb_driver]     9
+# [apb_monitor]    15
 # [apb_seq_00_lsb]     1
 # [apb_spi_env]     2
 # [apb_spi_virtual_sequence_00_lsb]     1
@@ -288,10 +498,10 @@
 # [spi_agent]     2
 # [spi_agent_top]     1
 # [spi_driver]     4
-# [spi_monitor]     3
-# [spi_seq_reset]     1
+# [spi_monitor]     4
+# [spi_seq]     1
 # ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
-#    Time: 2910 ns  Iteration: 54  Instance: /top
+#    Time: 2510 ns  Iteration: 54  Instance: /top
 # Saving coverage database on exit...
-# End time: 10:30:38 on Dec 30,2026, Elapsed time: 0:00:02
+# End time: 11:57:07 on Dec 30,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 2
