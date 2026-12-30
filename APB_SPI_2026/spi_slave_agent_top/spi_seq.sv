@@ -11,11 +11,11 @@ endclass
 
 
 
-class spi_seq_reset extends spi_seq_base;
+class spi_seq extends spi_seq_base;
 	
-	`uvm_object_utils(spi_seq_reset)
+	`uvm_object_utils(spi_seq)
 	
-	function new(string name="spi_seq_reset");
+	function new(string name="spi_seq");
 		super.new(name);
 	
 	endfunction
@@ -23,9 +23,6 @@ class spi_seq_reset extends spi_seq_base;
 	task body();
 	
 	`uvm_info(get_type_name,"Body called",UVM_LOW)
-
-		
-		repeat(1)
 			begin
 			req=spi_xtns::type_id::create("req");
 				start_item(req);

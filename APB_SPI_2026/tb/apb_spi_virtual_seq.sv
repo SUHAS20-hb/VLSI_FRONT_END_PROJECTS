@@ -52,7 +52,7 @@ class apb_spi_virtual_sequence_reset extends apb_spi_virtual_sequence_base;
 
 
 apb_seq_reset apb_reset_seqh;
-spi_seq_reset spi_reset_seqh;
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_reset)
 
@@ -66,7 +66,7 @@ spi_seq_reset spi_reset_seqh;
 task body();
 	super.body();
 	apb_reset_seqh=apb_seq_reset::type_id::create("apb_reset_seqh");
-	spi_reset_seqh=spi_seq_reset::type_id::create("spi_reset_seqh");
+	spi_seqh=spi_seq::type_id::create("spi_reset_seqh");
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
 	foreach(apb_seqrh[i])
@@ -75,8 +75,8 @@ task body();
 	end
 
 
-//	foreach(spi_seqrh[i])
-//		spi_reset_seqh.start(spi_seqrh[i]);
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
 
 endtask
 
@@ -88,7 +88,7 @@ endclass
 
 class apb_spi_virtual_sequence_00_lsb extends apb_spi_virtual_sequence_base;
 apb_seq_00_lsb s_00_lsb;
-spi_seq_reset spi_reset_seqh;
+spi_seq spi_seqh;
 
 	`uvm_object_utils(apb_spi_virtual_sequence_00_lsb)
 
@@ -102,20 +102,21 @@ task body();
 	super.body();
 
 	s_00_lsb=apb_seq_00_lsb::type_id::create("s_00_lsb");
-	spi_reset_seqh=spi_seq_reset::type_id::create("spi_reset_seqh");
+	spi_seqh=spi_seq::type_id::create("spi_reset_seqh");
 
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_00_lsb.start(apb_seqrh[i]);
 		end
 	
-	
 	foreach(spi_seqrh[i])
-		spi_reset_seqh.start(spi_seqrh[i]);
+		spi_seqh.start(spi_seqrh[i]);
 
-
+join
 
 endtask
 endclass
@@ -134,18 +135,27 @@ apb_seq_01_lsb s_01_lsb;
 
 	endfunction
 
+	spi_seq spi_seqh;
 
 
 task body();
 	super.body();
 
 	s_01_lsb=apb_seq_01_lsb::type_id::create("s_01_lsb");
+	spi_seqh=spi_seq::type_id::create("spi_reset_seqh");
 
 	`uvm_info(get_type_name,"Body called",UVM_LOW);
+
+fork
 	foreach(apb_seqrh[i])
 		begin
 		s_01_lsb.start(apb_seqrh[i]);
 		end
+	
+	foreach(spi_seqrh[i])
+		spi_seqh.start(spi_seqrh[i]);
+
+join
 
 
 endtask

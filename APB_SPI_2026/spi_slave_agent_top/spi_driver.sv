@@ -49,12 +49,16 @@ class spi_driver extends uvm_driver #(spi_xtns);
 	task drv_to_dut(spi_xtns a_h);
 
 	logic [7:0]ctrl;
-	logic lsb=ctrl[0];
-	logic cphase=ctrl[2];
-	logic cpol=ctrl[3];
+	logic lsb;
+	logic cphase;
+	logic cpol;
 
 	if(!uvm_config_db #(int)::get(this,"","ctrl_reg",ctrl))
 		`uvm_fatal(get_type_name,"Cannot get ctrl_reg")
+
+	lsb=ctrl[0];
+	cphase=ctrl[2];
+	cpol=ctrl[3];
 
 
 	@(vif.spi_drv_cb);
@@ -76,6 +80,7 @@ class spi_driver extends uvm_driver #(spi_xtns);
 
 		vif.spi_drv_cb.miso <= lsb ? a_h.miso[i] : a_h.miso[7-i];
  	end
+
 
 	`uvm_info(get_type_name,$sformatf("%s",a_h.sprint()),UVM_LOW)
 

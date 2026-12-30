@@ -76,6 +76,7 @@ class apb_seq_00_lsb extends apb_seq_base;
 			send_data_packet(1,8'b00000010,2);
 			send_data_packet(1,8,5);
 			send_data_packet(0,0,3);
+			send_data_packet(0,0,5);
 			end
 
 	endtask

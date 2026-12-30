@@ -16,7 +16,7 @@ class apb_spi_vtest_base extends uvm_test;
          int has_apb_agent = 1;
          int has_spi_agent = 1;
 
-	logic [7:0]ctrl=8'b01010001;
+	logic [7:0]ctrl=8'b01010101;
 
    
 	function void config_apb_spi();
@@ -182,7 +182,7 @@ apb_spi_virtual_sequence_00_lsb vseqh;
 		phase.raise_objection(this);
 			
 		vseqh.start(envh.v_sequencer);
-		#1000;	
+		#800;	
 		phase.drop_objection(this);
 		
 	endtask

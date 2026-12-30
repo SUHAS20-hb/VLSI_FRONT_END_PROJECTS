@@ -116,7 +116,7 @@ class spi_monitor extends uvm_monitor;
 		end
 
    		 
-		`uvm_info(get_type_name,$sformatf("%s",h1.sprint()),"UVM_LOW");
+		`uvm_info(get_type_name,$sformatf("%s",h1.sprint()),UVM_LOW);
 
 		monitor_port.write(h1);
 	

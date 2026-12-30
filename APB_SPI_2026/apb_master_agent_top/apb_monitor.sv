@@ -52,13 +52,9 @@ class apb_monitor extends uvm_monitor;
 		
 		apb_xtns tr;
 
-//	repeat(2)
-//	@(vif.apb_mon_cb);
+	wait(vif.apb_mon_cb.preset_n);
 
-	wait(!vif.apb_mon_cb.preset_n);
-
-//	repeat(3)
-//	 @(vif.apb_mon_cb);
+	 @(vif.apb_mon_cb);
 		begin
 
       		if (vif.apb_mon_cb.psel && vif.apb_mon_cb.penable && vif.apb_mon_cb.pready)
@@ -85,8 +81,7 @@ class apb_monitor extends uvm_monitor;
          				 tr.prdata = vif.apb_mon_cb.prdata;
 
 				monitor_port.write(tr);
-		//	tr.print();
-			`uvm_info(get_type_name,$sformatf("%s",tr.sprint()),UVM_LOW)
+				`uvm_info(get_type_name,$sformatf("%s",tr.sprint()),UVM_LOW)
 
 			end
 
